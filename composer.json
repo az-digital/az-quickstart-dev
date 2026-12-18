@@ -23,7 +23,7 @@
         "drupal/migrate_devel": "3.1.0",
         "drupal/upgrade_status": "4.3.10",
         "kint-php/kint": "6.1.1",
-        "liuggio/fastest": "1.14.2"
+        "liuggio/fastest": "1.14.3"
     },
     "extra": {
         "branch-alias": {
